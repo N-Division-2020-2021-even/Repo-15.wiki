@@ -1,4 +1,4 @@
-image::https://www.walmart.com/ip/Intelligent-Combat-Fighting-Robot-Remote-Control-Programmable-Interactive-Toys/361443802[alt =remote]
+
 Need statement :-
 
 A baby care center is in need of the toys that entertain children
@@ -30,3 +30,5 @@ But what if their own stuffed toys narrate the same story to them? Interesting r
 
 
 https://github.com/N-Division-2020-2021-even/Repo-15/blob/main/toys.jpg
+
+
